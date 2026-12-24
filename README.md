@@ -137,18 +137,19 @@ Logistic Regression is suitable as a production baseline because it achieves the
 ## 8. Project Structure
 
 ```text
-assignment2-AIModelExperiment/
-├── customer_reviews_sentiment.csv
-├── assignment2.ipynb
+AI-Model-Experiment-Evaluation/
+├── data/
+│   ├──customer_reviews_sentiment.csv
+├── notebook/
+│   ├──experiment_notebook.ipynb
 ├── documentation/
 │   ├── predictions.csv
 │   ├── model_comparison.csv
 │   ├── model_comparison_summary.png
 │   ├── confusion_matrix_classic.png
 │   └── confusion_matrix_gemini.png
-├── report.py (optional; not used by the notebook)
 ├── README.md
 ├── requirements.txt
-├── .env.example (optional)
+├── .env
 └── .gitignore
 ```

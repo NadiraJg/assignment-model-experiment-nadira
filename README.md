@@ -137,7 +137,7 @@ Logistic Regression is suitable as a production baseline because it achieves the
 ## 8. Project Structure
 
 ```text
-AI-Model-Experiment-Evaluation/
+assignment-model-experiment-nadira/
 ├── data/
 │   ├──customer_reviews_sentiment.csv
 ├── notebook/
